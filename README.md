@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**alfiyaabuthahir1377-web/alfiyaabuthahir1377-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm**Alfiya**
+Computer science and engineering 
+student from India 🇮🇳
 
-Here are some ideas to get you started:
+✨ Passionate about Web Development  
+💻 Love creating simple and creative web apps  
+🌱 Currently learning HTML, CSS & JavaScript  
+🚀 Improving my coding skills every day  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 I’m currently working on ...Mini Web Projects
+- 🌱 I’m currently learning ...Data Structures
+- 👯 I’m looking to collaborate on ...Beginner-friendly web projects
+- 🤔 I’m looking for help with ...Advanced JavaScript concepts
+- 💬 Ask me about ...HTML & CSS basics
+- C programming
+- Web design ideas
+- 📫 How to reach me: ...LinkedIn: Alfiya abuthahir 
+- ⚡ Fun fact: ...I enjoy turning creative ideas into real websites! ✨
 -->
